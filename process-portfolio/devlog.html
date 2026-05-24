@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>日本百名山マップ 制作ログ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>日本百名山マップ 制作ログ</h1>
+    <a href="index.html">← 戻る</a>
+  </header>
+
+  <main>
+    <section class="card">
+  <h2>制作ルール</h2>
+
+  <p><strong>AI使用について</strong></p>
+  <p>
+    AIの使用は可能。ただし、コピペ禁止。
+    また、1つずつ文法や意味を理解したうえで使用する。
+  </p>
+
+  <p><strong>制作方針</strong></p>
+  <p>
+    完成品だけでなく、制作中に発生した課題・改善点・学んだことを記録する。
+  </p>
+</section>
+    <section class="card">
+      <h2>ログを投稿する</h2>
+
+      <label>課題点</label>
+      <textarea id="problem"></textarea>
+
+      <label>改善点</label>
+      <textarea id="solution"></textarea>
+
+      <label>学んだこと</label>
+      <textarea id="learning"></textarea>
+
+      <label>コード画像</label>
+      <input type="file" id="codeImage" accept="image/*">
+      <button type="button" onclick="clearImage()">画像を削除</button>
+      <label>その他メモ</label>
+      <textarea id="memo"></textarea>
+
+      <button id="submit-button" onclick="saveLog()">投稿する</button>
+    </section>
+
+    <section class="card">
+      <h2>投稿一覧</h2>
+      <div id="log-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
